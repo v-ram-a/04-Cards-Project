@@ -1,0 +1,100 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  flex-wrap: wrap;
+}
+
+html,body{
+  height: 100%;
+  width: 100%;
+  background-color: rgb(203, 229, 251);
+}
+
+#parent{
+  display: flex;
+}
+
+#main {
+  height: 300px;
+  width: 250px;
+  background-color: white;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 25px;
+}
+
+#top{
+  height: 25%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+#top img{
+  height: 45px;
+  width: 45px;
+  border: 1px solid rgb(178, 178, 178);
+  padding: 4px;
+  border-radius: 50%;
+}
+
+#top button{
+  padding: 3px 5px;
+}
+
+#center{
+  height: 50%;
+  width: 100%;
+}
+
+#center h4 span{
+  font-size: 13.5px;
+  font-weight: 400;
+}
+
+#center h3{
+  margin-top: 2px;
+}
+
+#center .tag{
+  margin-top: 3px;
+  font-size: 13.5px;
+  font-weight: 500;
+  display: flex;
+  gap: 8px;
+  margin: 5px 3px;
+
+}
+
+#center .tag h4{
+  font-weight: 500;
+  color: #111;
+  background-color: #dadada;
+  padding: 3px 6px;
+  border-radius: 5px;
+}
+
+#bottom{
+  height: 25%;
+  width: 100%;
+  border-top: 2px solid gray;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 5px;
+}
+
+#bottom #cash{
+  height: 100%;
+  width: 65%;
+}
+
+
+#bottom #cash p{
+  font-size: 13.5px;
+}
+
+#bottom #apply{
+  height: 100%;
+  width: 35%;
+}
